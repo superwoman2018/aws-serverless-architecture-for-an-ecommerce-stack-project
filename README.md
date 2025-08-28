@@ -1,0 +1,2 @@
+# aws-serverless-architecture-for-an-ecommerce-stack-project
+ This project demonstrates a secure, scalable serverless e-commerce architecture on AWS. It uses Terraform for infrastructure provisioning and AWS SAM for serverless application deployment, integrating services like API Gateway, Lambda, DynamoDB, and S3. Security is enforced with OPA/Conftest policies, ensuring compliance &amp; resilience
